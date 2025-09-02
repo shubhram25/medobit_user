@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "279678911485",
+    "project_id": "medobit-19a05",
+    "storage_bucket": "medobit-19a05.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:279678911485:android:e16db6863239c5c30a4f94",
+        "android_client_info": {
+          "package_name": "com.medobit.firebase"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "279678911485-va33lt0qa4j18ko0vkam1m6ambie5ika.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBqVxPOFB5IjZ68hNe0ZhVvtQJnY19bpck"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "279678911485-va33lt0qa4j18ko0vkam1m6ambie5ika.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
